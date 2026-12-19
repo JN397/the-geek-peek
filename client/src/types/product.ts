@@ -1,5 +1,5 @@
 // 1. Define what properties a Product item must have (TypeScript Interface)
-interface Product {
+export interface Product {
   id: string;
   name: string;
   category: string;
