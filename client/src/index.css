@@ -30,7 +30,7 @@
    --color-surface-hover: var(--bg-surface-hover);
    --color-ink: var(--text-primary);
    --color-muted: var(--text-muted);
-   --color-accent: var(--text-accent)
+   --color-highlight: var(--text-accent);
    --color-line: var(--border-subtle);
    --color-mint: var(--accent-mint);
    --color-mint-text: var(--accent-mint-text);

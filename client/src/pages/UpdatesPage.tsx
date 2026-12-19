@@ -1,6 +1,6 @@
 export function UpdatesPage() {
     return (
-        <div className="max-w-7x1 mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
             <h1 className="font-display">Updates</h1>
         </div>
     )
