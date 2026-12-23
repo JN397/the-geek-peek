@@ -30,7 +30,7 @@ export function HomePage() {
                 <p className="text-xs font-ui text-muted flex items-center gap-2 pt-2"><Award /> Voted #1 Local Game Store – Best of Cleveland 2024</p>
                 </div>
                 
-                <div className="aspect-[4/3] max-h-[420px] overflow-hidden rounded-2xl border border-line">
+                <div className="aspect-4/3 max-h-105 overflow-hidden rounded-2xl border border-line">
                     <img src={heroImage} className="rounded-2xl border border-line object-cover w-full h-full shadow-sm"/>
                 </div>
             </section>
@@ -109,7 +109,7 @@ export function HomePage() {
                             <img src={onepiece} className="w-10 h-10 object-contain opacity-80" />
                         </div>                
                             <div>
-                                <p className="font-display font-bold text-lg">One Piece </p>
+                                <p className="font-display font-bold text-lg">One Piece</p>
                                 <p className="text-xs font-ui opacity-80">500,000+ singles</p>
                             </div>
                     </Link>
