@@ -29,6 +29,25 @@ export function ShopPage() {
             <p className="text-xs font-ui uppercase tracking-wider text-highlight">The Catalog</p>
             <h1 className="font-display font-bold text-3xl sm:text-4xl text-ink">Shop the catalog</h1>
             <p className="text-sm text-muted">Showing {filteredProducts.length} items</p>
+            <div className="flex flex-wrap items-center gap-2">
+                {CATEGORIES.map((cat) => (
+                <button key={cat.slug} onClick={() => setSearchParams(cat.slug === 'all' ? {} : { category: cat.slug })}
+                className={`px-4 py-2 rounded-full text-xs font-ui transition cursor-pointer ${cat.slug === selectedCategory.slug ? 'bg-mint text-mint-text font-semibold' : 'bg-surface border border-line text-muted hover:text-ink'}`}>
+                    {cat.label}
+                </button>
+                ))}
+            </div>
+            <input value={searchQuery} onChange={(e) => setSearchQuery(e.target.value)} 
+            className="w-full md:w-72 bg-surface border border-line rounded-xl px-4 py-2.5 text-sm text-ink placeholder:text-muted focus:outline-none focus:border-highlight transition" 
+            placeholder="Search cards & items..." 
+            />
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                {filteredProducts.map((product) => (
+                <ProductCard key={product.id} product={product} />
+            ))}
+            </div>
         </div>
+        
     )
 }
