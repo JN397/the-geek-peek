@@ -11,7 +11,7 @@ export const ProductCard = ({ product }:
         return <Link to={'/product/' + product.id} className="group bg-surface border border-line rounded-2xl overflow-hidden flex flex-col justify-between transition hover:-translate-y-1">
             <section>
                 <div className="aspect-4/3 bg-surface-hover overflow-hidden relative">
-                    <img src={product.image} alt={product.name}  className="w-full h-full object-cover group-hover:scale-105 transition duration-300"/>
+                    <img src={product.image} alt={product.name}  className="w-full h-full object-contain p-3 group-hover:scale-105 transition duration-300"/>
                     <span className="absolute top-3 left-3 bg-lavender text-lavender-text text-xs font-ui font-semibold px-2.5 py-1 rounded-full">{product.category}</span>
                 </div>
             </section>
