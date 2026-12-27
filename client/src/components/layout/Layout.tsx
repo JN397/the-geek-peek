@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Navbar } from "./Navbar";
 import { Footer } from "./Footer";
+import { CartDrawer } from "./CartDrawer";
 
 export function Layout({ children }: { children: ReactNode }) {
     return (
@@ -9,6 +10,7 @@ export function Layout({ children }: { children: ReactNode }) {
                 Free shipping on orders over $99
             </div>
             <Navbar />
+            <CartDrawer />
             <main className="flex-1">{children}</main>
             <Footer />
         </div>
