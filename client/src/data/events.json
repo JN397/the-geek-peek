@@ -1,0 +1,39 @@
+[
+    {
+        "id": "mtg-002",
+        "title": "Friday Night Magic Commander",
+        "game": "mtg",
+        "date": "Friday, Jan 9",
+        "time": "4:00 PM",
+        "description": "Tables are open and available to all anytime during store hours. We usually have a group of Magic the Gathering players around 4 pm-close."
+    },
+
+    {
+        "id": "pkm-002",
+        "title": "Pokemon Open Play",
+        "game": "pokemon",
+        "date": "Friday, Jan 9",
+        "time": "6:00 PM",
+        "description": "Tables are open and available to all anytime during store hours. We usually have people who play pokemon show up around this time"
+    },
+
+    {
+        "id": "op-001",
+        "title": "Open Play",
+        "game": "tabletop",
+        "date": "Friday, Jan 9",
+        "time": "2:00 PM",
+        "description": "Tables are open and available to all anytime during store hours."
+    },
+
+    {
+        "id": "pr-001",
+        "title": "Pre Release",
+        "game": "mtg",
+        "date": "Friday, Jan 16",
+        "time": "6:00 PM",
+        "entryFee": 30,
+        "registrationNote": "Sign up in-store 30 mins before start",
+        "description": "Be sure to join our Pre Release event in Draft format"
+    }
+]
