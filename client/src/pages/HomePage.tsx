@@ -1,10 +1,10 @@
 import { Link } from "react-router-dom"
 import { Award, Layers, Users, Clock, ArrowRight, ArrowUpRight } from "lucide-react";
-import heroImage from "../assets/images/heroimage.jpg";
+import heroImage from "../assets/images/heroImage.jpg";
 import mtg from "../assets/images/commanderSymbol.png";
 import d20 from "../assets/images/dTwentyDice.svg";
 import onepiece from "../assets/images/onePiece.svg";
-import pokemon from "../assets/images/pokemonsymbol.svg";
+import pokemon from "../assets/images/pokemonSymbol.svg";
 
 export function HomePage() {
     return (
